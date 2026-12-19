@@ -40,4 +40,4 @@ This project was developed as part of the Object Oriented Programming Lab Final 
 
 ## Author
 
-Student Project – Attendance Management System
+Sohan Ahemmed – Attendance Management System
